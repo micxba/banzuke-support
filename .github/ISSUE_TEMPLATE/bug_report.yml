@@ -1,0 +1,51 @@
+name: Bug Report
+description: Something isn't working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill out the details below so we can investigate.
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      description: Which version of Banzuke are you using? (About screen)
+      placeholder: "e.g., 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & iOS Version
+      placeholder: "e.g., iPhone 16 Pro, iOS 26.2"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly. What did you expect vs. what actually happened?
+      placeholder: |
+        When I switch to the Banzuke tab after selecting a past tournament, the rankings don't update and still show the current tournament.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this issue?
+      placeholder: |
+        1. Go to the Basho tab
+        2. Select a past tournament from the dropdown
+        3. Switch to the Banzuke tab
+        4. Observe rankings are for the wrong tournament
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Screenshots, screen recordings, or any other details that might help.
+    validations:
+      required: false

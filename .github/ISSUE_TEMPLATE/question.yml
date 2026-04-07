@@ -1,0 +1,22 @@
+name: Question
+description: Ask a question about using Banzuke
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question about Banzuke? Check the [FAQ](https://banzuke.sre2go.com) first, then ask here if you need more help.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version (if relevant)
+      placeholder: "e.g., 1.0.0"
+    validations:
+      required: false
